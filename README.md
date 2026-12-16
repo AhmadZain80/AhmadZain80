@@ -1,5 +1,5 @@
 <div align="center"> 
-  <img src="image.png_a0ccfd7b.jpg" width="90%" alt="Coding"/>
+  <img src="image.png_a0ccfd7b.jpg" width="85%" alt="Coding"/>
 </div>
 <img align="right" alt="coding" width="400" src="690916725-7e18ac3d-ac77-47da-b0c8-ffebcb0d3d60-removebg-preview.png" />
 
