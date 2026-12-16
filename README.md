@@ -1,7 +1,7 @@
 <div align="center"> 
-  <img src="Ahmad Zain_ Building Intelligent AI Systems.png" width="100%" alt="Ahmad Zain_ Building Intelligent AI Systems.png"/>
+  <img src="Ahmad Zain_ Building Intelligent AI Systems.png" width="100%" alt="mage.png_a0ccfd7b.jpg"/>
 </div>
-<img align="right" alt="coding" width="400" src="image.png_a0ccfd7b.jpg" />
+<img align="right" alt="coding" width="400" src="mage.png_a0ccfd7b.jpg" />
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ahmadzain80&label=Profile%20views&color=0e75b6&style=flat" alt="ahmadzain80" /> </p>
 
