@@ -46,55 +46,11 @@
 
 ## Languages and tools
 
-<table>
-  <tr>
-    <td width="170"><b>Languages</b></td>
-    <td><img alt="Python, C++, C, JavaScript, HTML, CSS" src="https://skillicons.dev/icons?i=python,cpp,c,js,html,css&theme=dark" /></td>
-  </tr>
-  <tr>
-    <td><b>Generative AI</b></td>
-    <td>
-      <img alt="LangChain" src="https://img.shields.io/badge/LangChain-161B22?style=for-the-badge&logo=langchain&logoColor=00C2A8" />
-      <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-161B22?style=for-the-badge&logo=langgraph&logoColor=00C2A8" />
-      <img alt="Model Context Protocol" src="https://img.shields.io/badge/MCP-161B22?style=for-the-badge&logo=modelcontextprotocol&logoColor=00C2A8" />
-      <img alt="RAG" src="https://img.shields.io/badge/RAG-0B8F83?style=for-the-badge" />
-      <img alt="AI Agents" src="https://img.shields.io/badge/AI%20Agents-0B8F83?style=for-the-badge" />
-      <img alt="OpenRouter" src="https://img.shields.io/badge/OpenRouter-161B22?style=for-the-badge&logo=openrouter&logoColor=00C2A8" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>AI and data</b></td>
-    <td>
-      <img alt="scikit-learn, TensorFlow, PyTorch" src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch&theme=dark" />
-      <img alt="pandas" height="48" src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" />
-      <img alt="NumPy" height="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" />
-      <img alt="Matplotlib" height="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" />
-      <img alt="seaborn" height="48" src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" />
-      <img alt="Streamlit" height="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/streamlit/streamlit-original.svg" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Frontend</b></td>
-    <td><img alt="React, Vite" src="https://skillicons.dev/icons?i=react,vite&theme=dark" /></td>
-  </tr>
-  <tr>
-    <td><b>Backend</b></td>
-    <td><img alt="FastAPI" src="https://skillicons.dev/icons?i=fastapi&theme=dark" /></td>
-  </tr>
-  <tr>
-    <td><b>Databases</b></td>
-    <td>
-      <img alt="PostgreSQL, Supabase" src="https://skillicons.dev/icons?i=postgres,supabase&theme=dark" />
-      <img alt="SQL" src="https://img.shields.io/badge/SQL-161B22?style=for-the-badge" />
-      <img alt="pgvector" src="https://img.shields.io/badge/pgvector-161B22?style=for-the-badge" />
-      <img alt="ChromaDB" src="https://img.shields.io/badge/ChromaDB-161B22?style=for-the-badge" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Tools</b></td>
-    <td><img alt="Git, GitHub, GitHub Actions, Docker, Postman, Vercel, Netlify" src="https://skillicons.dev/icons?i=git,github,githubactions,docker,postman,vercel,netlify&theme=dark" /></td>
-  </tr>
-</table>
+<div align="center">
+
+<img width="100%" alt="Languages: Python, C++, C, JavaScript, HTML, CSS. Generative AI: LangChain, LangGraph, MCP, RAG, AI Agents, OpenRouter. AI and data: scikit-learn, TensorFlow, PyTorch, pandas, NumPy, Matplotlib, seaborn, Streamlit. Frontend: React, Vite. Backend: FastAPI. Databases: PostgreSQL, MongoDB, SQL, Supabase, pgvector, ChromaDB. Tools: Git, GitHub, GitHub Actions, Docker, Postman, Vercel, Netlify." src="tech-stack.svg" />
+
+</div>
 
 <!-- ═══════════════ PROJECTS ═══════════════ -->
 
